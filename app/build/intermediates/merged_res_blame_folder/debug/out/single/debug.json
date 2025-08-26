@@ -1,0 +1,206 @@
+[
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable-anydpi-v24_ic_app_icon.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-pngs-0:\\drawable-anydpi-v24\\ic_app_icon.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_view_expense_gradient.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\view_expense_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_premium_view_card.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\premium_view_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\layout_expense_item.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\layout\\expense_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable-xhdpi_ic_app_icon_round.png.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-pngs-0:\\drawable-xhdpi\\ic_app_icon_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_glass_card.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\glass_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_button_ripple.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\button_ripple.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_save_button_gradient.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\save_button_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable-xxhdpi_ic_app_icon_round.png.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-pngs-0:\\drawable-xxhdpi\\ic_app_icon_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable-anydpi-v24_ic_app_icon_round.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-pngs-0:\\drawable-anydpi-v24\\ic_app_icon_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_total_accent_line.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\total_accent_line.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_premium_expense_item.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\premium_expense_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_card_accent.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\card_accent.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_ultra_premium_input.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\ultra_premium_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_premium_glass_card.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\premium_glass_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_total_gradient.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\total_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_premium_total_gradient.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\premium_total_gradient.xml"
+    },
+    {
+        "merged": "com.expensetracker.app-merged_res-4:/drawable_delete_btn_bg.xml.flat",
+        "source": "com.expensetracker.app-main-6:/drawable/delete_btn_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_expense_item_modern.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\expense_item_modern.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable-xhdpi_ic_app_icon.png.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-pngs-0:\\drawable-xhdpi\\ic_app_icon.png"
+    },
+    {
+        "merged": "com.expensetracker.app-merged_res-4:/layout_expense_item.xml.flat",
+        "source": "com.expensetracker.app-main-6:/layout/expense_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable-hdpi_ic_app_icon.png.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-pngs-0:\\drawable-hdpi\\ic_app_icon.png"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_premium_add_card.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\premium_add_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_neon_button.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\neon_button.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable-ldpi_ic_app_icon_round.png.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-pngs-0:\\drawable-ldpi\\ic_app_icon_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable-xxhdpi_ic_app_icon.png.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-pngs-0:\\drawable-xxhdpi\\ic_app_icon.png"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_accent_line.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\accent_line.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_card_gradient.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\card_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable-ldpi_ic_app_icon.png.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-pngs-0:\\drawable-ldpi\\ic_app_icon.png"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_add_expense_gradient.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\add_expense_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_icon_circle_bg_alt.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\icon_circle_bg_alt.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable-mdpi_ic_app_icon_round.png.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-pngs-0:\\drawable-mdpi\\ic_app_icon_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable-xxxhdpi_ic_app_icon.png.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-pngs-0:\\drawable-xxxhdpi\\ic_app_icon.png"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_card_accent_alt.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\card_accent_alt.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable-mdpi_ic_app_icon.png.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-pngs-0:\\drawable-mdpi\\ic_app_icon.png"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable-xxxhdpi_ic_app_icon_round.png.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-pngs-0:\\drawable-xxxhdpi\\ic_app_icon_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_ultra_modern_bg.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\ultra_modern_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_gradient_background.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\gradient_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_modern_gradient_bg.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\modern_gradient_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_dark_card.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\dark_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_icon_circle_bg.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\icon_circle_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\layout_activity_expense_list.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\layout\\activity_expense_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable-hdpi_ic_app_icon_round.png.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-pngs-0:\\drawable-hdpi\\ic_app_icon_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\layout_activity_add_expense.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\layout\\activity_add_expense.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_premium_input.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\premium_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_expense_icon_bg.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\expense_icon_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_input_background.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\input_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-merged_res-4:\\drawable_expense_item_gradient.xml.flat",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\drawable\\expense_item_gradient.xml"
+    }
+]

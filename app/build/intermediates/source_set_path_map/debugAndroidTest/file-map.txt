@@ -1,0 +1,4 @@
+com.expensetracker.test.app-androidTest-0 C:\ExpenseTracker\app\build\generated\res\resValues\androidTest\debug
+com.expensetracker.test.app-mergeDebugAndroidTestResources-1 C:\ExpenseTracker\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.expensetracker.test.app-mergeDebugAndroidTestResources-2 C:\ExpenseTracker\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.expensetracker.test.app-merged_res-3 C:\ExpenseTracker\app\build\intermediates\merged_res\debugAndroidTest

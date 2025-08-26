@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-mergeDebugResources-3:\\layout\\activity_expense_list.xml",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\layout\\activity_expense_list.xml"
+    },
+    {
+        "merged": "com.expensetracker.app-mergeDebugResources-3:/layout/expense_item.xml",
+        "source": "com.expensetracker.app-main-6:/layout/expense_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-mergeDebugResources-3:\\layout\\expense_item.xml",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\layout\\expense_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-mergeDebugResources-3:\\layout\\activity_add_expense.xml",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\layout\\activity_add_expense.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-mergeDebugResources-3:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Lokendra Singh\\.gradle\\daemon\\8.9\\com.expensetracker.app-main-6:\\layout\\activity_main.xml"
+    }
+]

@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Circular background -->
+    <path android:pathData="M54,54m-50,0a50,50 0,1 1,100 0a50,50 0,1 1,-100 0">
+        <aapt:attr name="android:fillColor" xmlns:aapt="http://schemas.android.com/aapt">
+            <gradient 
+                android:startY="4" android:startX="4" android:endY="104" android:endX="104"
+                android:type="linear">
+                <item android:offset="0" android:color="#667eea"/>
+                <item android:offset="0.5" android:color="#764ba2"/>
+                <item android:offset="1" android:color="#f093fb"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    
+    <!-- Wallet -->
+    <path android:pathData="M30,40 L78,40 Q82,40 82,44 L82,64 Q82,68 78,68 L30,68 Q26,68 26,64 L26,44 Q26,40 30,40 Z"
+          android:fillColor="#FFFFFF"
+          android:fillAlpha="0.95"/>
+    
+    <!-- Card -->
+    <path android:pathData="M30,48 L70,48 L70,56 L30,56 Z"
+          android:fillColor="#4ECDC4"/>
+    
+    <!-- Dollar symbol -->
+    <path android:pathData="M54,30 C57,30 60,33 60,36 C60,39 57,42 54,42 C51,42 48,39 48,36 C48,33 51,30 54,30 Z"
+          android:fillColor="#FFD700"/>
+    
+    <path android:pathData="M52,32 L52,40 M50,34 Q50,32 52,32 L56,32 Q58,32 58,34 Q58,36 56,36 L52,36 Q50,36 50,38 Q50,40 52,40 L56,40 Q58,40 58,42 M56,32 L56,40"
+          android:strokeColor="#FFFFFF"
+          android:strokeWidth="1.2"
+          android:strokeLineCap="round"/>
+    
+
+</vector>
